@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-13T16:29:00+05:30",
+  "defaultTokenId": "classic",
+  "tokens": [
+    {
+      "id": "royal_lion_chibi",
+      "name": "Royal Chibi Lion",
+      "category": "animals",
+      "style": "chibi_royal_sprites",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13T16:29:00+05:30",
+      "active": true,
+      "format": "enc",
+      "layout": "1x4_horizontal",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/lion_v1.enc",
+      "colors": {
+        "red": {
+          "index": 0,
+          "name": "Crimson Red",
+          "hex": "#D63230",
+          "file": "lion_v1.enc"
+        },
+        "green": {
+          "index": 1,
+          "name": "Emerald Green",
+          "hex": "#3B8E4E",
+          "file": "lion_v1.enc"
+        },
+        "blue": {
+          "index": 2,
+          "name": "Sapphire Blue",
+          "hex": "#2A6FDB",
+          "file": "lion_v1.enc"
+        },
+        "yellow": {
+          "index": 3,
+          "name": "Royal Gold",
+          "hex": "#F2B738",
+          "file": "lion_v1.enc"
+        }
+      },
+      "rendering": {
+        "hasBase": false,
+        "ySort": true,
+        "selectionRingBelow": true,
+        "highDpi": true
+      }
+    }
+  ]
+}
