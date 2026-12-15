@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "updatedAt": "2026-12-15T22:51:00+05:30",
   "defaultTokenId": "classic",
   "tokens": [
@@ -140,12 +140,12 @@
       "name": "Royal Chibi Owl",
       "category": "animals",
       "style": "chibi_royal_sprites",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updatedAt": "2026-12-15T22:51:00+05:30",
       "active": true,
       "format": "enc",
       "layout": "1x4_horizontal",
-      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/owl_v1.enc",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/owl_v2.enc",
       "colors": {
         "red": {
           "index": 0,
@@ -184,12 +184,12 @@
       "name": "Royal Chibi Puppy Dog",
       "category": "animals",
       "style": "chibi_royal_sprites",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updatedAt": "2026-12-15T22:51:00+05:30",
       "active": true,
       "format": "enc",
       "layout": "1x4_horizontal",
-      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/puppy_v1.enc",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/puppy_v2.enc",
       "colors": {
         "red": {
           "index": 0,
