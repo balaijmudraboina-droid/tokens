@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-13T16:29:00+05:30",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-15T22:51:00+05:30",
   "defaultTokenId": "classic",
   "tokens": [
     {
@@ -38,6 +38,182 @@
           "name": "Royal Gold",
           "hex": "#F2B738",
           "file": "lion_v1.enc"
+        }
+      },
+      "rendering": {
+        "hasBase": false,
+        "ySort": true,
+        "selectionRingBelow": true,
+        "highDpi": true
+      }
+    },
+    {
+      "id": "royal_wolf_chibi",
+      "name": "Royal Chibi Wolf",
+      "category": "animals",
+      "style": "chibi_royal_sprites",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-15T22:51:00+05:30",
+      "active": true,
+      "format": "enc",
+      "layout": "1x4_horizontal",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/wolf_v1.enc",
+      "colors": {
+        "red": {
+          "index": 0,
+          "name": "Crimson Red",
+          "hex": "#D63230",
+          "file": "wolf_v1.enc"
+        },
+        "green": {
+          "index": 1,
+          "name": "Emerald Green",
+          "hex": "#3B8E4E",
+          "file": "wolf_v1.enc"
+        },
+        "blue": {
+          "index": 2,
+          "name": "Sapphire Blue",
+          "hex": "#2A6FDB",
+          "file": "wolf_v1.enc"
+        },
+        "yellow": {
+          "index": 3,
+          "name": "Royal Gold",
+          "hex": "#F2B738",
+          "file": "wolf_v1.enc"
+        }
+      },
+      "rendering": {
+        "hasBase": false,
+        "ySort": true,
+        "selectionRingBelow": true,
+        "highDpi": true
+      }
+    },
+    {
+      "id": "royal_tiger_chibi",
+      "name": "Royal Chibi Tiger",
+      "category": "animals",
+      "style": "chibi_royal_sprites",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-15T22:51:00+05:30",
+      "active": true,
+      "format": "enc",
+      "layout": "1x4_horizontal",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/tiger_v1.enc",
+      "colors": {
+        "red": {
+          "index": 0,
+          "name": "Crimson Red",
+          "hex": "#D63230",
+          "file": "tiger_v1.enc"
+        },
+        "green": {
+          "index": 1,
+          "name": "Emerald Green",
+          "hex": "#3B8E4E",
+          "file": "tiger_v1.enc"
+        },
+        "blue": {
+          "index": 2,
+          "name": "Sapphire Blue",
+          "hex": "#2A6FDB",
+          "file": "tiger_v1.enc"
+        },
+        "yellow": {
+          "index": 3,
+          "name": "Royal Gold",
+          "hex": "#F2B738",
+          "file": "tiger_v1.enc"
+        }
+      },
+      "rendering": {
+        "hasBase": false,
+        "ySort": true,
+        "selectionRingBelow": true,
+        "highDpi": true
+      }
+    },
+    {
+      "id": "royal_owl_chibi",
+      "name": "Royal Chibi Owl",
+      "category": "animals",
+      "style": "chibi_royal_sprites",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-15T22:51:00+05:30",
+      "active": true,
+      "format": "enc",
+      "layout": "1x4_horizontal",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/owl_v1.enc",
+      "colors": {
+        "red": {
+          "index": 0,
+          "name": "Crimson Red",
+          "hex": "#D63230",
+          "file": "owl_v1.enc"
+        },
+        "green": {
+          "index": 1,
+          "name": "Emerald Green",
+          "hex": "#3B8E4E",
+          "file": "owl_v1.enc"
+        },
+        "blue": {
+          "index": 2,
+          "name": "Sapphire Blue",
+          "hex": "#2A6FDB",
+          "file": "owl_v1.enc"
+        },
+        "yellow": {
+          "index": 3,
+          "name": "Royal Gold",
+          "hex": "#F2B738",
+          "file": "owl_v1.enc"
+        }
+      },
+      "rendering": {
+        "hasBase": false,
+        "ySort": true,
+        "selectionRingBelow": true,
+        "highDpi": true
+      }
+    },
+    {
+      "id": "royal_puppy_chibi",
+      "name": "Royal Chibi Puppy Dog",
+      "category": "animals",
+      "style": "chibi_royal_sprites",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-15T22:51:00+05:30",
+      "active": true,
+      "format": "enc",
+      "layout": "1x4_horizontal",
+      "bundleUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/tokens/main/puppy_v1.enc",
+      "colors": {
+        "red": {
+          "index": 0,
+          "name": "Crimson Red",
+          "hex": "#D63230",
+          "file": "puppy_v1.enc"
+        },
+        "green": {
+          "index": 1,
+          "name": "Emerald Green",
+          "hex": "#3B8E4E",
+          "file": "puppy_v1.enc"
+        },
+        "blue": {
+          "index": 2,
+          "name": "Sapphire Blue",
+          "hex": "#2A6FDB",
+          "file": "puppy_v1.enc"
+        },
+        "yellow": {
+          "index": 3,
+          "name": "Royal Gold",
+          "hex": "#F2B738",
+          "file": "puppy_v1.enc"
         }
       },
       "rendering": {
